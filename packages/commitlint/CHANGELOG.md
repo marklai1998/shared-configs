@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.4](https://github.com/marklai1998/shared-configs/compare/shared-config-commitlint@v1.1.3...shared-config-commitlint@v1.1.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update commitlint monorepo to v21.3.0 ([#279](https://github.com/marklai1998/shared-configs/issues/279)) ([e1b95cb](https://github.com/marklai1998/shared-configs/commit/e1b95cb27ece516a533e772f626cf77d5d516a81))
+
 ## [1.1.3](https://github.com/marklai1998/shared-configs/compare/shared-config-commitlint@v1.1.2...shared-config-commitlint@v1.1.3) (2026-10-26)
 
 
